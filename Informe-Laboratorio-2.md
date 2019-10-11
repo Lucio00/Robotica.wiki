@@ -49,3 +49,6 @@ Imagen 5. Diagrama eléctrico de la conexión de un LED y una resistencia con un
 
 Imagen 6. Diagrama eléctrico de la conexión de un LED y un potenciómetro con un Arduino.
 
+## Conclusión
+Finalmente se concluye que las conexiones realizadas eran las adecuadas, dado que el potenciómetro variaba la intensidad lumínica del LED, no se quemó nigún elemento y se logró recibir un retorno de información de la conexión realizada.
+Se versionó el código desde el extraído en Arduino IDLE, pasando por el ciclo "FOR", hasta el código que recibe información a través de un puerto serial. 
